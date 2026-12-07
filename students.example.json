@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Sophie Martin",
+    "email": "sophie@example.com",
+    "level": "B1 · Intermediate",
+    "completedLessons": 6,
+    "totalLessons": 10,
+    "nextLesson": {"title":"Everyday conversations", "date":"2026-12-10", "time":"17:00 CET"},
+    "bookingUrl": "",
+    "homework": [
+      {"id":"past-tense","title":"Past tense practice","lesson":"Lesson 6","due":"2026-12-09","instructions":"Write five sentences about what you did last weekend. Use a different past-tense verb in each sentence. Then read your sentences aloud."},
+      {"id":"everyday-vocabulary","title":"Everyday vocabulary","lesson":"Lesson 6","due":"2026-12-10","instructions":"Choose ten words you use at home or work. Write a definition and an example sentence for each, then practise saying them without reading."}
+    ],
+    "skills": [
+      {"name":"Speaking","value":70}, {"name":"Listening","value":65}, {"name":"Grammar","value":55}, {"name":"Vocabulary","value":75}
+    ],
+    "materials": [
+      {"id":"past-tense-guide","title":"Past tense guide","detail":"Grammar reference","filename":"past-tense-guide.txt","content":"Past tense guide\n\nUse the simple past for completed actions. Add -ed to regular verbs. Learn irregular forms individually, such as go → went and buy → bought.\n\nPractice: Write three sentences about yesterday."},
+      {"id":"conversation-prompts","title":"Conversation prompts","detail":"Speaking practice","filename":"conversation-prompts.txt","content":"Conversation prompts\n\n1. Describe your morning routine.\n2. Tell a friend about a place you visited recently.\n3. Explain how to prepare your favourite meal."}
+    ]
+  }
+]
